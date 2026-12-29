@@ -1,4 +1,5 @@
 // 앱의 알림함(종 배지)에 뜨는 소식 목록. 릴리즈 때 배포용 공개 저장소(Git_Patcher_4_BTs_Release)의 news.json 으로 자동 복사된다(.github/workflows/release.yml).
+// 릴리즈 없이 소식만 고쳐 main 에 push 해도 바로 복사된다(.github/workflows/news.yml).
 // 새 버전을 낼 때마다 맨 위에 한 항목을 추가한다.  id: 항목마다 달라야 함(읽음 표시에 쓰임)  title: 필수  body / url: 생략 가능  date: yyyy-MM-dd
 // 최신이 위로 정렬되고(같은 날짜면 파일 순서), 앱은 최근 30개만 보여 준다.
 [
