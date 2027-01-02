@@ -1,14 +1,14 @@
 [
   {
-    "id": "geek-2027-01-01",
-    "date": "2027-01-01",
-    "title": "[GeekNews] 게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것",
-    "url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    "id": "geek-2027-01-02",
+    "date": "2027-01-02",
+    "title": "[GeekNews] Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+    "url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
-    "id": "humor-2027-01-01",
-    "date": "2027-01-01",
+    "id": "humor-2027-01-02",
+    "date": "2027-01-02",
     "title": "오늘의 유머",
-    "body": "커밋 메시지 \"수정\", \"진짜 수정\", \"이번엔 진짜\", \"제발\""
+    "body": "주석: // 건드리지 마세요. 왜 되는지 아무도 모릅니다."
   }
 ]
